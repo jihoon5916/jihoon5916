@@ -1,4 +1,4 @@
-## Hi there 👋
+## 안녕하새오 👋
 
 <!--
 **jihoon5916/jihoon5916** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,5 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🔭 임베디드 SW 개발 업무를 주로 하고 있어오
 
-이런 것도 있구나 신기방기
+- 🌱 소프트웨어 아키텍처에 대해 공부하고 있어오
